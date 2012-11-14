@@ -20,7 +20,7 @@ You should then be able to visit http://127.0.0.1:8000/tests/test.html in your b
 
 Tests should always pass, if you see a failure then run the test suite again to ensure it wasnt an intermittent failure. If you reliably see any failed tests then you will need to investigate before doing further work.
 
-From then its simple, try looking for a test similar to the test you want to write in tests/test.*.js, copy it and amend it to exactly what you want to test.
+From then its simple, try looking for a test similar to the test you want to write in tests/test.*.js, copy it and amend it to exactly what you want to test. Refresh the browser to run your tests and check thier status.
 
 Remember that tests should include plenty of asserts `ok(!err, "Wrote initial Document")` and the tests should be standalone and be able to be run and pass by itself.
 
