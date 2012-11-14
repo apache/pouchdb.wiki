@@ -1,4 +1,4 @@
-So you want to contribute some code to PouchDB? awesome, here is where you can get some help getting started. The first step is to fork the PouchDB repository and clone it (you will also want to add the pouchdb repo):
+So you want to contribute some code to PouchDB? awesome, here is where you can get some help getting started. The first step is to fork the PouchDB repository and clone it (you will also want to add a remote to point to the pouchdb repo):
 
     $ git clone git@github.com:myname/pouchdb.git
     $ git remote add pouchdb https://github.com/daleharvey/pouchdb.git
