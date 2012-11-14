@@ -5,6 +5,8 @@ The first step is to fork the PouchDB repository and clone it (you will also wan
     $ git clone git@github.com:myname/pouchdb.git
     $ git remote add pouchdb https://github.com/daleharvey/pouchdb.git
 
+Once you have done that, you should make sure you can run the current test suite. There is a page documenting how to do that: https://github.com/daleharvey/pouchdb/wiki/Running-and--Writing-Tests
+
 Now, if there isnt an issue open about the change you are making, it is usually best to open one. This makes sure that you dont spend time working on something that someone else is already working on and that if anyone has looked at this issue before they can give you some guidance.
 
 Once you have an issue, create a new branch for that issue:
