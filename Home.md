@@ -1,1 +1,1 @@
-[/wiki/Running-and-Writing-Tests](Running-and-Writing-Tests)
+[Running-and-Writing-Tests](/wiki/Running-and-Writing-Tests)
