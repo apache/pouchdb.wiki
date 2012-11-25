@@ -1,4 +1,3 @@
-# Who/What Is Using Pouch
 If you have more, feel free to add them.
 
 ## Adapters/Plugins
