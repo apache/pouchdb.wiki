@@ -7,6 +7,7 @@ The browser test suite requires a running CouchDB instance in 'Admin Party' mode
 PouchDB has various dependancies on node.js, you will need node.js installed and then make sure to install the PouchDB dependancies, you can then start a development server.
 
     $ cd pouchdb
+    $ npm install -g grunt
     $ npm install
     $ grunt server cors-server forever
 
