@@ -8,15 +8,15 @@ PouchDB has various dependancies on node.js, you will need node.js installed and
 
     $ cd pouchdb
     $ npm install
-    $ ./pouch start-dev
+    $ grunt server cors-server forever
 
 or if you arent running CouchDB on 127.0.0.1:5984 then:
 
-    $ ./pouch start-dev --couch=http://ahost.iriscouch.com
+    $ grunt server cors-server:2020:http://myhost.iriscouch.com forever
 
 You should then be able to visit http://127.0.0.1:8000/tests/test.html in your browser of choice to see the test suite run. If you want to run the node.js PouchDB test suite you can run: 
 
-    $ ./pouch test node
+    $ grunt server cors-server node-qunit
 
 Tests should always pass, if you see a failure then run the test suite again to ensure it wasnt an intermittent failure. If you reliably see any failed tests then you will need to investigate before doing further work.
 
