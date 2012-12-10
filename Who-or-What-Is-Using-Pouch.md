@@ -9,3 +9,4 @@ If you have more, feel free to add them.
 ## Open Source + Demo Apps
 * [Timepouch](https://github.com/chesles/timepouch), a command-line time tracking utility made with node.js and PouchDB. 
 * [Trakkr](https://github.com/daleharvey/trakkr), A Web based location tracker.
+* [PouchDB + Phonegap Demo] (https://bitbucket.org/axemclion/pouchdb-phonegap-ios/src), A demo app showing PouchDB working on Phonegap. 
