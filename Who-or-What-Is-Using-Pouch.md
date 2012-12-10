@@ -6,5 +6,6 @@ If you have more, feel free to add them.
 * [Leaflet.pouch](https://github.com/calvinmetcalf/leaflet.pouch), a plugin to use pouch in [Leaflet](http://leafletjs.com/).
     * [Demo Map](http://calvin.iriscouch.com/leafpouch/_design/leafpouch/index.html)
 
-## Demo Apps
+## Open Source + Demo Apps
 * [Timepouch](https://github.com/chesles/timepouch), a command-line time tracking utility made with node.js and PouchDB. 
+* [Trakkr](https://github.com/daleharvey/trakkr), A Web based location tracker.
