@@ -4,7 +4,7 @@ If you have more, feel free to add them.
 * [Backbone-pouchdb](http://jo.github.com/backbone-pouchdb/), for using pouch with backbone.
     * [Example TODO App](http://jo.github.com/backbone-pouchdb/examples/todos/).
 * [Leaflet.pouch](https://github.com/calvinmetcalf/leaflet.pouch), a plugin to use pouch in [Leaflet](http://leafletjs.com/).
-    * [Demo Map](http://calvin.iriscouch.com/leafpouch/_design/leafpouch/index.html)
+    * [Demo Map](http://calvin.iriscouch.com/leafletpouch/_design/leaflet/index.html)
 
 ## Open Source + Demo Apps
 * [Timepouch](https://github.com/chesles/timepouch), a command-line time tracking utility made with node.js and PouchDB. 
