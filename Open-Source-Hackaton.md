@@ -3,3 +3,4 @@
 * Caleb Perkins - [@rofflebuster](https://github.com/rofflebuster)
 * Brian Toth - [@briantoth](https://github.com/briantoth)
 * Yong Michael - [@ymichael](https://github.com/ymichael)
+* Adam Polak - [@adampolak](https://github.com/adampolak)
