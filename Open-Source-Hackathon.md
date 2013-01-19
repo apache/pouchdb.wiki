@@ -5,3 +5,4 @@
 * Yong Michael - [@ymichael](https://github.com/ymichael)
 * Adam Polak - [@adampolak](https://github.com/adampolak)
 * Howon Lee [@howonlee](https://github.com/howonlee)
+* Nick Thompson - [@nick-thompson](https://github.com/nick-thompson)
