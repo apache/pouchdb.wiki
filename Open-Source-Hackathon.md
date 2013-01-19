@@ -6,3 +6,4 @@
 * Adam Polak - [@adampolak](https://github.com/adampolak)
 * Howon Lee [@howonlee](https://github.com/howonlee)
 * Ben Rudolph [@benrudolph](https://github.com/benrudolph)
+* Ross Tate - [@rosstate](https://github.com/rosstate)
