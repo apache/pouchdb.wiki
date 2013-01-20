@@ -6,4 +6,7 @@
 * Adam Polak - [@adampolak](https://github.com/adampolak)
 * Howon Lee [@howonlee](https://github.com/howonlee)
 * Ben Rudolph [@benrudolph](https://github.com/benrudolph)
+* Tomasz Kołodziejski [@neojski](https://github.com/neojski)
+* Soon Chun Mun [@chunmun](https://github.com/chunmun)
+* Zi Chun Koh [@zichun](https://github.com/zichun)
 * Ross Tate - [@rosstate](https://github.com/rosstate)
