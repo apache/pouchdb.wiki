@@ -1,4 +1,4 @@
-*Proper CI - Dale Harvey
+* Proper CI - Dale Harvey
 *HTTP API for Node
 *Admin UI for PouchDB
 *Interactive API Visualization - Ben Rudolph
