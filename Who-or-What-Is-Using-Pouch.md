@@ -5,7 +5,7 @@ If you have more, feel free to add them.
 
 ## Adapters/Plugins
 * [Backbone-pouchdb](http://jo.github.com/backbone-pouchdb/), for using pouch with backbone.
-    * [Example TODO App](http://jo.github.com/backbone-pouchdb/examples/todos/).
+    * [Example TODO App](http://jo.github.com/backbone-pouchdb/examples/todos/) / [With Synchronisation](http://jo.github.com/backbone-pouchdb/examples/todos-sync/_attachments/)
 * [Leaflet.pouch](https://github.com/calvinmetcalf/leaflet.pouch), a plugin to use pouch in [Leaflet](http://leafletjs.com/).
     * [Demo Map](http://calvin.iriscouch.com/leafletpouch/_design/leaflet/index.html)
 
