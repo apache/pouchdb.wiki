@@ -6,4 +6,6 @@ ajax is the method to make http requests, it is also available as a method 'requ
 * headers: object with key value pairs for use as headers.
 * timeout:how long to wait before canceling the request, defaults to 10000 (10 seconds), set to 0 to disable. 
 * auth: object of the form {username : "YourUsername",password:"your password"}, use if you want to set auth header.
-* body, for a post or put request this is the body, if json is true, parsed as json. 
+* body: for a post or put request this is the body, if json is true, parsed as json. 
+### extend
+extend is identical to [jQuery's version](http://api.jquery.com/jQuery.extend/) except you call it with extend() instead of $.extend()
