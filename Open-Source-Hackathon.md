@@ -10,4 +10,4 @@
 * Soon Chun Mun [@chunmun](https://github.com/chunmun)
 * Zi Chun Koh [@zichun](https://github.com/zichun)
 * Ross Tate - [@rosstate](https://github.com/rosstate)
-* Nick Thompson - [@nick-thompson](https://github.com/nick-thompson)
+* Nick Thompson - [@nick-thompson](https://github.com/nick-thompson) ("trypwire" in irc)
