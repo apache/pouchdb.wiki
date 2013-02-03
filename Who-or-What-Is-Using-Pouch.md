@@ -14,3 +14,4 @@ If you have more, feel free to add them.
 * [Trakkr](https://github.com/daleharvey/trakkr), A Web based location tracker.
 * [PouchDB + Phonegap Demo] (https://bitbucket.org/axemclion/pouchdb-phonegap-ios/src), A demo app showing PouchDB working on Phonegap. 
 * [The Conference](https://github.com/axemclion/conference), An app for coordinating a conference with flaky wifi, winner of the [December Mozilla Dev Derby](https://developer.mozilla.org/en-US/demos/devderby/2012/december/).
+* [Xcayp](https://xcayp.com) A pouch app with a self hosted minimalistic IDE.
