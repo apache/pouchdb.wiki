@@ -17,7 +17,8 @@ http://neojski.github.com/pouchdb-utils/visualizeRevTree.html (see also: https:/
 ### DataCouch
 ### Automated Cloud Provisioning
 ### Drone - Howon
+https://github.com/howonlee/copterpedagog
+This is a bit of a piece of crap right now, uncrappifying this over spring break
 ### Pi
 ### Benchmarking Suite
-
 
