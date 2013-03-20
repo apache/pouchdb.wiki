@@ -2,6 +2,8 @@ If you have more, feel free to add them.
 
 ## Tools
 * [Puton](https://github.com/ymichael/Puton), A document viewer / admin tool for PouchDB
+* [PouchDB-Server](https://github.com/nick-thompson/pouchdb-server/), A HTTP interface for PouchDB
+* [CouchDB-Harness](https://github.com/nick-thompson/couchdb-harness), A utility for testing CouchDB + PouchDB
 
 ## Adapters/Plugins
 * [Backbone-pouchdb](http://jo.github.com/backbone-pouchdb/), for using pouch with backbone.
