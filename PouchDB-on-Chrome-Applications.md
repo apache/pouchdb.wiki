@@ -12,7 +12,7 @@ Two options:
 1. You want to test the tests which use `eval()` in some way shape or form:
     1. Install a version of Chrome that's before when they took the legacy stuff out, which included the ability to mess with security like we did and enable `eval()`'s.
 [Go here for details on the old version.](https://developer.chrome.com/extensions/apps.html)
-    2. Go to chrome extensions, enable developer mode, install the package app from the pouchdb directory. Run the app. This brings up test.html, the web runner.
+    2. Go to chrome extensions, enable developer mode, install the package app from the pouchdb directory. Run the app. This brings up test.html, the web runner. The tests should all pass.
 2. You don't mind that all the tests which use `eval()` in some way shape or form fail:
     1. Change the `manifest_version` in `manifest.json` to `2`, instead of `1` which it currently is
-    2. Go to Chrome extensions, enable Developer Mode, install the package app from the Pouchdb directory. Run the app. This brings up test.html, the web runner. The tests should all pass.
+    2. Go to Chrome extensions, enable Developer Mode, install the package app from the Pouchdb directory. Run the app. This brings up test.html, the web runner.
