@@ -3,6 +3,7 @@ Actually, that was sort of a lie. Here's the explanation:
 
 All of PouchDB works fine on Chrome Apps, except for the fact that the latest manifest version (manifest version 2) absolutely bans the use of `eval()` in Chrome applications. Makes sense, because `eval()` is insecure, but it means that the parts of our code that uses `eval()` just don't work unless you use an older manifest version.
 To complicate matters, the older manifest version has actually been phased out in the newer versions of Chrome.
+There is a possible workaround around this, using [sandboxing](http://developer.chrome.com/apps/sandboxingEval.html). We're investigating this, and if you're using Pouch on a Chrome app, you might seriously investigate this, also.
 
 How to test or use the functionality for Chrome Apps:
 
