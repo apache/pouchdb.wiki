@@ -15,7 +15,10 @@ or if you arent running CouchDB on 127.0.0.1:5984 then:
 
     $ grunt connect cors-server:2020:http://myhost.iriscouch.com forever
 
-You should then be able to visit http://127.0.0.1:8000/tests/test.html in your browser of choice to see the test suite run. If you want to run the node.js PouchDB test suite you can run: 
+You should then be able to visit http://127.0.0.1:8000/tests/test.html in your browser of choice to see the test suite run. Note that if you just want to run tests in specific files, you can do something like this:
+http://127.0.0.1:8000/tests/test.html?testFiles=test.basics.js,test.views.js
+
+If you want to run the node.js PouchDB test suite you can run: 
 
     $ grunt node-qunit
 
