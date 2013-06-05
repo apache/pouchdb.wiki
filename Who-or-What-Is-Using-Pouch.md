@@ -19,5 +19,5 @@ If you have more, feel free to add them.
 * [Xcayp](https://xcayp.com) A pouch app with a self hosted minimalistic IDE.
 * [calvinmetcalf](https://github.com/calvinmetcalf) wrote a series of blog posts, I wrote a three part series about pouch([Part 1](http://cwmma.tumblr.com/post/39926807885/pouchdb-an-intro), [Part 2](http://cwmma.tumblr.com/post/40516499487/in-which-we-explain-how-to-use-pouchdb), [Part 3](http://cwmma.tumblr.com/post/41782044503/lets-make-an-app-pouchdb), [Part 4](http://cwmma.tumblr.com/post/42426608055/lets-build-a-pouchdb-app-we-arent-ashamed-of)), which resulted  in making [this app](https://calvin.iriscouch.com/backbone/_design/pouch/_rewrite/home), which is available [on Github](https://github.com/calvinmetcalf/flaming-wight).
 * [Metakaolin](https://github.com/natevw/metakaolin), a mobile-friendly map vector editing interface by @natevw — [early static demo](https://developer.mozilla.org/en-US/demos/detail/metakaolin)
-* [Pouchvision](http://pouchvision.com)
+* [Pouchvision](http://pouchvision.com), interact with the PouchDB API to learn how to use it
 * [chromepouch.com](http://chromepouch.com) just a chrome extension with a tad bit of pouch in it
