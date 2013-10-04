@@ -1,4 +1,4 @@
-[Background: @natevw is writing a new PouchDB adapter called [PeerPouch](https://github.com/natevw/PeerPouch), this page will start as notes along the way. Please don't consider it authoritative, I/@natevw don't even know if the customApi is/will-ever-be considered stable…]
+[Background: I/@natevw am writing a new PouchDB adapter called [PeerPouch](https://github.com/natevw/PeerPouch), I'm starting this page as my notes along the way in the hopes it can be made more thorough in the future or at least help someone else get started quicker next time. Please don't consider it authoritative, I don't even know if the customApi is/will-ever-be considered stable…]
 
 # Writing a custom PouchDB adapter
 
