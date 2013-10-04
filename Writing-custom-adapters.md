@@ -4,9 +4,7 @@
 
 ## Basic shape/registering it
 
-TBD: basic notes on e.g. how to register and how/when adapter gets initialized
-<https://github.com/natevw/PeerPouch/blob/master/pouch.webrtc.js#L12>
-<https://github.com/natevw/PeerPouch/blob/master/pouch.webrtc.js#L118>
+TBD: basic notes on e.g. how to register and how/when adapter gets initialized, e.g <https://github.com/natevw/PeerPouch/blob/master/pouch.webrtc.js#L12 and <https://github.com/natevw/PeerPouch/blob/master/pouch.webrtc.js#L118>
 
 ## Required "class" methods
 
