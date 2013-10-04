@@ -1,6 +1,6 @@
-# Writing a custom PouchDB adapter
-
 [Background: @natevw is writing a new PouchDB adapter called [PeerPouch](https://github.com/natevw/PeerPouch), this page will start as notes along the way. Please don't consider it authoritative, I [natevw] don't even know if the customApi is/will-ever-be considered stable…]
+
+# Writing a custom PouchDB adapter
 
 ## Basic shape/registering it
 
