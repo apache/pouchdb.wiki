@@ -6,6 +6,7 @@ If you have more, feel free to add them.
 * [CouchDB-Harness](https://github.com/nick-thompson/couchdb-harness), A utility for testing CouchDB + PouchDB
 
 ## Adapters/Plugins
+* [angular-pouchdb](https://github.com/wspringer/angular-pouchdb.git), simple wrapper for PouchDB
 * [backbone-pouch](http://jo.github.com/backbone-pouch/), for using pouch with backbone.
     * [Example TODO App](http://jo.github.com/backbone-pouch/examples/todos/) / [With Synchronisation](http://jo.github.com/backbone-pouch/examples/todos-sync/)
 * [Leaflet.pouch](https://github.com/calvinmetcalf/leaflet.pouch), a plugin to use pouch in [Leaflet](http://leafletjs.com/).
