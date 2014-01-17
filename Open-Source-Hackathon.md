@@ -3,3 +3,4 @@
 
 * Maciej Dębski - [@mdebski](https://github.com/mdebski)
 * Jakub Sygnowski - [@sygi](https://github.com/sygi)
+* Maciej Matraszek - [@matrach](https://github.com/matrach)
