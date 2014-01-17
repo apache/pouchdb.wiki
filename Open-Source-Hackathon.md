@@ -2,3 +2,4 @@
 * Ross Tate - [@rosstate](https://github.com/rosstate)
 
 * Maciej Dębski - [@mdebski](https://github.com/mdebski)
+* Jakub Sygnowski - [@sygi](https://github.com/sygi)
