@@ -5,3 +5,6 @@
 * Jakub Sygnowski - [@sygi](https://github.com/sygi)
 * Maciej Matraszek - [@matrach](https://github.com/matrach)
 * Maciej Kisiel - [@maciej-kisiel](https://github.com/maciej-kisiel)
+* Adam Shih - [@adamshih](https://github.com/adamshih)
+* Josh Sun - [@qs44](https://github.com/qs44)
+* Victoria Wu - [@vw52](https://github.com/vw52)
