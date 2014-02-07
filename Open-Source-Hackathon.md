@@ -8,3 +8,4 @@
 * Adam Shih - [@adamshih](https://github.com/adamshih)
 * Josh Sun - [@qs44](https://github.com/qs44)
 * Victoria Wu - [@vw52](https://github.com/vw52)
+* Zhu Wang - [@wangzhucn](https://github.com/wangzhucn)
