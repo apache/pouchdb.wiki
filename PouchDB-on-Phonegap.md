@@ -8,24 +8,26 @@ Here's an example of PouchDB usage in Phonegap:
 
 ```
 var database;
-//the below, or something like it, is necessary to use PouchDB functionality!
+
+// The below, or something like it, is necessary to use PouchDB functionality!
 document.addEventListener("deviceready", onDeviceReady, false);
+
 function onDeviceReady(){
-	Pouch('helloworld', {}, function (err, db) {
-		if (err) {
-			console.log("Error while creating database: " + err)
-			for( var e in err) {
-				console.log("Error element: " + e + " -> "  + err[e]);
-			}
-			return;
-		}
-		console.log("Successfully made new database");
-		database = db;
-		db.post({_id: 'doc1', title: 'Hello World' }, {}, function (err, response) {
-			console.log("created doc: " + response.ok);
-			console.log("doc id:  " + response.id)
-			console.log("rev: " + response.rev)
-		})
-	});
+    new PouchDB("helloworld", {}, function (err, db) {
+        if (err) {
+            console.log("Error while creating database: " + err)
+            for(var e in err) {
+                console.log("Error element: " + e + " -> "  + err[e]);
+            }
+            return;
+        }
+        console.log("Successfully made new database");
+        database = db;
+        db.post({title: "Hello, World!" }, {}, function (err, response) {
+            console.log("Created doc: " + response.ok);
+            console.log("Doc ID:  " + response.id)
+            console.log("Revision: " + response.rev)
+        })
+    });
 };
 ```
