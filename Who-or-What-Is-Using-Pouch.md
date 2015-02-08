@@ -5,6 +5,22 @@ If you have more, feel free to add them.
 * [PouchDB-Server](https://github.com/nick-thompson/pouchdb-server/), A HTTP interface for PouchDB
 * [CouchDB-Harness](https://github.com/nick-thompson/couchdb-harness), A utility for testing CouchDB + PouchDB
 
+## Tutorials
+
+* [Sync Data Using PouchDB In Your Ionic Framework App](http://devgirl.org/2014/12/30/sync-data-using-pouchdb-in-your-ionic-framework-app/)
+* [Building an Offline First App with PouchDB](http://www.sitepoint.com/building-offline-first-app-pouchdb/)
+* [An Introduction To PouchDB ](https://blog.engineyard.com/2014/an-introduction-to-pouchdb)
+* [How to Create a PouchDB Infobot ](https://blog.engineyard.com/2014/pouchdb-infobot)
+* [Getting started with PouchDB and CouchDB](https://www.youtube.com/watch?v=-Z7UF2TuSp0) (video)
+
+## Tutorials for specific environments
+
+* [pouchdb-phonegap-cordova](https://github.com/nolanlawson/pouchdb-phonegap-cordova)
+* [pouchdb-ionic](https://github.com/nolanlawson/pouchdb-ionic)
+* [pouchdb-nw](https://github.com/nolanlawson/pouchdb-nw) (Node-Webkit)
+* [pouchdb-atom-shell](https://github.com/nolanlawson/pouchdb-atom-shell)
+* [pouchdb-chrome-app](https://github.com/nolanlawson/pouchdb-chrome-app)
+
 ## Adapters/Plugins
 * [angular-pouchdb](https://github.com/wspringer/angular-pouchdb.git), simple wrapper for PouchDB
 * [backbone-pouch](http://jo.github.com/backbone-pouch/), for using pouch with backbone.
@@ -25,3 +41,4 @@ If you have more, feel free to add them.
 * [Cozy Emails](https://www.npmjs.org/package/emails) A modern webmail that stores your mail in a PouchDB instance.
 * [Cozy Mobile](https://github.com/cozy-labs/cozy-mobile) A file browser for mobile that syncs with a Cozy personal cloud.
 * [Cozy Light](https://github.com/cozy-labs/cozy-light) A lightweight personal cloud that stores its data in PouchDB.
+* [NPM Browser](http://www.npm-browser.com) Replicates all of NPM to your browser. [How it works.](https://github.com/pouchdb/npm-browser#readme)
