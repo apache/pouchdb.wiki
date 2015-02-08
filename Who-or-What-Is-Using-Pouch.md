@@ -1,6 +1,8 @@
 If you have more, feel free to add them.
 
 ## Tools
+* [PouchDB Inspector Firefox Add-on](https://addons.mozilla.org/firefox/addon/pouchdb-inspector/), inspect your PouchDB databases in Firefox
+* [PouchDB Inspector Chrome Extension](https://chrome.google.com/webstore/detail/pouchdb-inspector/hbhhpaojmpfimakffndmpmpndcmonkfa), inspect your PouchDB databases in Chrome
 * [Puton](https://github.com/ymichael/Puton), A document viewer / admin tool for PouchDB
 * [PouchDB-Server](https://github.com/nick-thompson/pouchdb-server/), A HTTP interface for PouchDB
 * [CouchDB-Harness](https://github.com/nick-thompson/couchdb-harness), A utility for testing CouchDB + PouchDB
