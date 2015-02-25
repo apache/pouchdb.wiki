@@ -10,7 +10,8 @@ function onDeviceReady() {
   // okay, now we have our database
 }
 
-// The below, or something like it, is necessary to use PouchDB functionality!
+// The below, or something like it, is necessary 
+// to use PouchDB functionality!
 document.addEventListener("deviceready", onDeviceReady, false);
 ```
 
