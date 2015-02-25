@@ -1,4 +1,4 @@
-PouchDB will try to detect if it's in a Cordova/Phonegap instance. However, you must create and use PouchDB inside an `onDeviceReady()` function, especially if you are using the [SQLite Plugin](https://github.com/brodysoft/Cordova-SQLitePlugin/), because PouchDB can only detect the SQLite Plugin after the  the `deviceready` event.
+PouchDB will try to detect if it's in a Cordova/Phonegap instance. However, you must create and use PouchDB inside an `onDeviceReady()` function, especially if you are using the [SQLite Plugin](https://github.com/brodysoft/Cordova-SQLitePlugin/), because PouchDB can only detect the SQLite Plugin after the `deviceready` event.
 
 Here's an example of PouchDB usage in Phonegap:
 
