@@ -2,7 +2,7 @@ PouchDB will try to detect if it's in a Cordova/Phonegap instance. However, you 
 
 Here's an example of PouchDB usage in Phonegap:
 
-```
+```js
 var db;
 
 function onDeviceReady() {
