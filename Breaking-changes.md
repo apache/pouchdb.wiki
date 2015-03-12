@@ -1,4 +1,4 @@
-PouchDB follows [semantic versioning](http://semver.org/).
+PouchDB follows [semantic versioning](http://semver.org/). Major version releases indicate breaking changes.
 
 PouchDB 3.0.0
 ======
@@ -12,8 +12,8 @@ PouchDB 3.0.0
 PouchDB 2.0.0
 =====
 
- * Remove allDbs (__[breaking][]__) (available as [a plugin](https://github.com/nolanlawson/pouchdb-all-dbs) instead) #1352 
- * Prototype-based db objects (__[breaking][]__) #1150 
- * Prototype-based plugins api (__[breaking][]__) #1387 
+ * Removed `PouchDB.allDbs()` (available as [a plugin](https://github.com/nolanlawson/pouchdb-all-dbs) instead) #1352 
+ * Prototype-based db objects. This means that `var get = db.get` will blow up, so write `var get = db.get.bind(db)` instead. #1150 
+ * Prototype-based plugins API. Ditto for plugins. #1387 
 
-[breaking]: http://calvinmetcalf.com/post/78223352156/pouchdb-2-0-0
+[Release blog post](http://calvinmetcalf.com/post/78223352156/pouchdb-2-0-0)
