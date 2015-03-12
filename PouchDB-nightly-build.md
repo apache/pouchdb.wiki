@@ -1,0 +1,1 @@
+PouchDB nightly builds are available from [pouchtest.com/nightly](http://pouchtest.com/nightly).
