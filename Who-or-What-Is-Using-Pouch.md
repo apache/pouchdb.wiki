@@ -29,6 +29,8 @@ If you have more, feel free to add them.
     * [Example TODO App](http://jo.github.com/backbone-pouch/examples/todos/) / [With Synchronisation](http://jo.github.com/backbone-pouch/examples/todos-sync/)
 * [Leaflet.pouch](https://github.com/calvinmetcalf/leaflet.pouch), a plugin to use pouch in [Leaflet](http://leafletjs.com/).
     * [Demo Map](http://calvin.iriscouch.com/leafletpouch/_design/leaflet/index.html)
+* [kendo-pouchdb](https://github.com/terikon/kendo-pouchdb), Kendo UI DataSource adapter.
+    * [Demo Grid](http://terikon.github.io/kendo-pouchdb/demo/kendo-pouchdb-grid.html)
 
 ## Open Source + Demo Apps
 * [Timepouch](https://github.com/chesles/timepouch), a command-line time tracking utility made with node.js and PouchDB. 
