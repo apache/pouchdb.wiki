@@ -1,5 +1,56 @@
 PouchDB follows [semantic versioning](http://semver.org/). Major version releases indicate breaking changes.
 
+PouchDB 4.0.0
+======
+
+* Removed `bluebird` and used `lie` as only `Promise` polyfill - ([#3839](https://github.com/pouchdb/pouchdb/issues/3839))
+
+We previously used `bluebird` as our `Promise` polyfill in node.js because it is a fast library. However `bluebird` contains a lot of non-standard `Promise` functionality, which authors could use and then have their code break in browsers as well as iojs and future versions of node.js, which have introduced a standard `Promise` implementation.
+
+PouchDB will always use the globally available `Promise` object where available, so if you have only used standard `Promise` functionality, this change will not break anything. If you require the extra functionality provided by `bluebird`, then you can have PouchDB use it with
+
+```js
+global.Promise = require('bluebird');
+````
+
+* Removed `local_seq` - ([#4080](https://github.com/pouchdb/pouchdb/issues/4080))
+
+This was a little-used functionality whose semantics are due to change in CouchDB 2.0.
+
+* Removed `onChange` and `complete` callbacks - ([#4098](https://github.com/pouchdb/pouchdb/issues/4098))
+
+These callbacks have long been replaced with the `EventEmitter`-style `changes()`, `replicate()` and `sync()` APIs, and are finally being removed. If you still have:
+
+```js
+db.changes({
+  onChange: changeFun,
+  complete: completeFun
+});
+```
+
+You can replace them with:
+
+```js
+db.changes()
+  .on('change', changeFun)
+  .on('complete', completeFun);
+```
+
+* Removed `uptodate` event - ([#4100](https://github.com/pouchdb/pouchdb/issues/4100))
+
+`uptodate` was an event introduced to indicate when a `live` replication had finished processing all current changes and was waiting on future changes. It has since been replaced by the `paused` event, which will do the same and additionally indicate whether the replication was paused due to an error. If you have:
+
+```js
+replication.on('uptodate', doneFun);
+```
+
+You can replace it with:
+
+```js
+replication.on('paused', doneFun);
+```
+
+
 PouchDB 3.0.0
 ======
 
