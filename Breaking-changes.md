@@ -1,5 +1,24 @@
 PouchDB follows [semantic versioning](http://semver.org/). Major version releases indicate breaking changes.
 
+**Note on auto-migration**: Persisted data is automatically migrated from old schemas to new schemas. In other words, a PouchDB database created in 1.x can be used in 4.x. However, you cannot downgrade once you have upgraded.
+
+Overview
+====
+
+- PouchDB 4.0.0
+  - PouchDB promises: `bluebird` is now `lie`
+  - Removed `local_seq`
+  - Removed `onChange` and `complete` callbacks
+  - Removed `uptodate` event
+- PouchDB 3.0.0
+  - Renamed `pouchdb-nightly.js` to `pouchdb.js`
+  - Removed `opts.server`
+  - Removed `error.name`; use `error.status` instead
+- PouchDB 2.0.0
+  - Removed `PouchDB.allDbs()`
+  - Prototype-based db objects
+  - Prototype-based plugins API
+
 PouchDB 4.0.0
 ======
 
