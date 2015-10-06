@@ -5,6 +5,10 @@ PouchDB follows [semantic versioning](http://semver.org/). Major version release
 Overview
 ====
 
+- PouchDB 5.0.0
+  - Removed `PouchDB.destroy()`; use `db.destroy()` instead
+  - Removed `'create'`, `'update'`, `'delete'` events; use `'change'` instead
+  - Removed `idb-alt` adapter
 - PouchDB 4.0.0
   - PouchDB promises: `bluebird` is now `lie`
   - Removed `local_seq`
@@ -18,6 +22,65 @@ Overview
   - Removed `PouchDB.allDbs()`
   - Prototype-based db objects
   - Prototype-based plugins API
+
+PouchDB 5.0.0
+=====
+
+
+* Remove `PouchDB.destroy()` ([#4223](http://github.com/pouchdb/pouchdb/issues/4223))
+
+Having a `destroy()` function on the `PouchDB` object was always a little awkward, which is why we introduced the `db.destroy()` alternative. So now that `PouchDB.destroy()` is out, upgrading your code should look like this:
+
+```js
+PouchDB.destroy('mydb');
+```
+
+becomes:
+
+```js
+new PouchDB('mydb').destroy();
+```
+
+Keep in mind that the `PouchDB` object is no longer usable after you `destroy()` it. So you should call `new PouchDB()` again if you want to re-use it.
+
+* Remove CRUD events ([#4224](http://github.com/pouchdb/pouchdb/issues/4224))
+
+These events (`'create'`, `'update'`, and `'delete'`) were intended to make the `changes()` API easier to work with, but they ended up being too ambitious and confusing, so 5.0.0 removes them.
+
+If you are relying on these events, then you can upgrade like so:
+
+```js
+db.changes({live: true})
+  .on('create', createListener)
+  .on('update', updateListener)
+  .on('delete', deleteListener);
+```
+
+becomes:
+
+
+```js
+db.changes({live: true})
+  .on('change', function (change) {
+    if (change.deleted) {
+      deleteListener(change);
+    } else if (change.changes.length === 1 &&
+               /^1-/.test(change.changes[0].rev)) {
+      createListener(change);
+    } else {
+      updateListener(change);
+    }
+  });
+```
+
+Keep in mind that this "update vs. create" test is not foolproof (what happens if a `2-` document is the first version that gets synced? what happens if two conflicting `1-` revisions are synced?), but it will match the old behavior.
+
+Most of the time, your UI should be able to handle document "updates" or "creates" equivalently, so `change.deleted` becomes the only special case. See [Efficiently managing UI state with PouchDB](http://pouchdb.com/2015/02/28/efficiently-managing-ui-state-in-pouchdb.html) for some details about how to do this.
+
+* Remove `idb-alt` plugin ([#4222](http://github.com/pouchdb/pouchdb/issues/4222))
+
+This was an alternative IndexedDB adapter based on [Level.js](https://github.com/maxogden/level.js), which was experimental and probably unused by anyone except the PouchDB developers themselves.
+
 
 PouchDB 4.0.0
 ======
