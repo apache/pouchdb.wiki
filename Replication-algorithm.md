@@ -1,4 +1,4 @@
 Some information about how replication algorithm works:
-- http://www.dataprotocols.org/en/latest/couchdb_replication.html
+- http://docs.couchdb.org/en/stable/replication/protocol.html#algorithm
 - https://github.com/couchbaselabs/TouchDB-iOS/wiki/Replication-Algorithm
-- https://github.com/apache/couchdb/blob/master/src/couchdb/couch_key_tree.erl
+- https://github.com/apache/couchdb-couch/blob/master/src/couch_key_tree.erl
