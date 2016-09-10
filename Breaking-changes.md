@@ -5,16 +5,25 @@ PouchDB follows [semantic versioning](http://semver.org/). Major version release
 Overview
 ====
 
-- PouchDB 5.0.0
+- PouchDB 6.0.0 ([blog post](https://pouchdb.com/2016/09/05/pouchdb-6.0.0.html))
+  - Removed `db.put(doc, id, rev)`, use `db.put({_id: id, _rev: rev, data: 'foo'})` instead
+  - Removed `new PouchDB(dbName).then` and `new PouchDB(dbName, callback)`, use `db.info()` instead to check for initialization errors
+  - Removed SQLite Plugin support, use [pouchdb-adapter-cordova-sqlite](https://github.com/nolanlawson/pouchdb-adapter-cordova-sqlite) instead
+  - Removed `extras` API, use [custom builds](https://pouchdb.com/custom.html) instead
+  - Removed `getUrl()`, `getHeaders()`, use `db.name` instead
+  - Removed `node-websql`, use [pouchdb-adapter-node-websql](https://www.npmjs.com/package/pouchdb-adapter-node-websql) instead
+  - Removed optional dependencies, use [custom builds](https://pouchdb.com/custom.html) instead
+  - View and filter functions are now executed in strict mode, use strict mode
+- PouchDB 5.0.0 ([blog post](https://pouchdb.com/2015/10/06/pouchdb-5.0.0-five-years-of-pouchdb.html))
   - Removed `PouchDB.destroy()`; use `db.destroy()` instead
   - Removed `'create'`, `'update'`, `'delete'` events; use `'change'` instead
   - Removed `idb-alt` adapter
-- PouchDB 4.0.0
+- PouchDB 4.0.0 ([blog post](https://pouchdb.com/2015/08/03/pouchdb-4.0.0-ballast-overboard.html))
   - PouchDB promises: `bluebird` is now `lie`
   - Removed `local_seq`
   - Removed `onChange` and `complete` callbacks
   - Removed `uptodate` event
-- PouchDB 3.0.0
+- PouchDB 3.0.0 ([blog post](https://pouchdb.com/2014/08/12/pouchdb-3.0.0.html))
   - Renamed `pouchdb-nightly.js` to `pouchdb.js`
   - Removed `opts.server`
   - Removed `error.name`; use `error.status` instead
