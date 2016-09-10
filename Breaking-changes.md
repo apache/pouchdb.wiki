@@ -27,7 +27,7 @@ Overview
   - Renamed `pouchdb-nightly.js` to `pouchdb.js`
   - Removed `opts.server`
   - Removed `error.name`; use `error.status` instead
-- PouchDB 2.0.0
+- PouchDB 2.0.0 ([blog post](http://calvinmetcalf.com/post/78223352156/pouchdb-200))
   - Removed `PouchDB.allDbs()`
   - Prototype-based db objects
   - Prototype-based plugins API
