@@ -32,6 +32,11 @@ Overview
   - Prototype-based db objects
   - Prototype-based plugins API
 
+PouchDB 6.0.0
+====
+
+See [blog post](https://pouchdb.com/2016/09/05/pouchdb-6.0.0.html) for details.
+
 PouchDB 5.0.0
 =====
 
