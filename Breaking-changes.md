@@ -14,6 +14,7 @@ Overview
   - Removed `node-websql`, use [pouchdb-adapter-node-websql](https://www.npmjs.com/package/pouchdb-adapter-node-websql) instead
   - Removed optional dependencies, use [custom builds](https://pouchdb.com/custom.html) instead
   - View and filter functions are now executed in strict mode, use strict mode
+  - `PouchDB.utils` (non-standard undocumented API) was removed in 5.4.0. Use [custom builds](https://pouchdb.com/custom.html) instead
 - PouchDB 5.0.0 ([blog post](https://pouchdb.com/2015/10/06/pouchdb-5.0.0-five-years-of-pouchdb.html))
   - Removed `PouchDB.destroy()`; use `db.destroy()` instead
   - Removed `'create'`, `'update'`, `'delete'` events; use `'change'` instead
