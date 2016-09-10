@@ -1,6 +1,6 @@
 PouchDB follows [semantic versioning](http://semver.org/). Major version releases indicate breaking changes.
 
-**Note on auto-migration**: Persisted data is automatically migrated from old schemas to new schemas. In other words, a PouchDB database created in 1.x can be used in 4.x. However, you cannot downgrade once you have upgraded.
+**Note on auto-migration**: PouchDB does automatic schema migrations, even across major versions. In other words, a PouchDB database created in 1.x can also be used in 6.x. However, you cannot downgrade once you have upgraded.
 
 Overview
 ====
