@@ -48,3 +48,4 @@ If you have more, feel free to add them.
 * [NPM Browser](http://www.npm-browser.com) Replicates all of NPM to your browser. [How it works.](https://github.com/pouchdb/npm-browser#readme)
 * [PPnet](https://github.com/pixelpark/ppnet) - a minimal social network that lets you own your data.
 * [Emails](https://www.npmjs.com/package/emails) - Modern Email Client based on React.js and PouchDB
+* [MK Note](https://github.com/Mo0812/MKNote) - A markdown powered note app running offline
