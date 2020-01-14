@@ -49,3 +49,4 @@ If you have more, feel free to add them.
 * [PPnet](https://github.com/pixelpark/ppnet) - a minimal social network that lets you own your data.
 * [Emails](https://www.npmjs.com/package/emails) - Modern Email Client based on React.js and PouchDB
 * [MK Note](https://github.com/Mo0812/MKNote) - A markdown powered note app running offline
+* [Koia](https://github.com/centeractive/koia) - A privacy-focused online charting and pivot tool
