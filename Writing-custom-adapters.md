@@ -15,7 +15,7 @@ TBD: basic notes on e.g. how to register and how/when adapter gets initialized, 
 
 ## Required "instance" methods
 
-[this list is basically copy-pasta grepping for "customApi." in <https://github.com/daleharvey/pouchdb/blob/master/src/pouch.adapter.js> right now]
+[this list is basically copy-pasta grepping for "customApi." in <https://github.com/daleharvey/pouchdb/blob/master/packages/pouchdb-core/src/adapter.js> right now]
 
 * bulkDocs
 * _getRevisionTree
