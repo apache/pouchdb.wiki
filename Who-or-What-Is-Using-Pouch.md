@@ -41,11 +41,10 @@ If you have more, feel free to add them.
 * [Metakaolin](https://github.com/natevw/metakaolin), a mobile-friendly map vector editing interface by @natevw — [early static demo](https://developer.mozilla.org/en-US/demos/detail/metakaolin)
 * [Pouchvision](http://pouchvision.benrudolph.com), interact with the PouchDB API to learn how to use it
 * [chromepouch.com](http://chromepouch.com) just a chrome extension with a tad bit of pouch in it
-* [Cozy Emails](https://www.npmjs.org/package/emails) A modern webmail that stores your mail in a PouchDB instance.
+* [Cozy Emails](https://www.npmjs.org/package/emails) A modern webmail that stores your mail in a PouchDB instance (based on React.js).
 * [Cozy Mobile](https://github.com/cozy-labs/cozy-mobile) A file browser for mobile that syncs with a Cozy personal cloud.
 * [Cozy Light](https://github.com/cozy-labs/cozy-light) A lightweight personal cloud that stores its data in PouchDB.
 * [NPM Browser](http://www.npm-browser.com) Replicates all of NPM to your browser. [How it works.](https://github.com/pouchdb/npm-browser#readme)
 * [PPnet](https://github.com/pixelpark/ppnet) - a minimal social network that lets you own your data.
-* [Emails](https://www.npmjs.com/package/emails) - Modern Email Client based on React.js and PouchDB
 * [MK Note](https://github.com/Mo0812/MKNote) - A markdown powered note app running offline
 * [Koia](https://github.com/centeractive/koia) - A privacy-focused online charting and pivot tool
