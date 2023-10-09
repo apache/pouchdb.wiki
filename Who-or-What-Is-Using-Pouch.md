@@ -48,3 +48,6 @@ If you have more, feel free to add them.
 * [PPnet](https://github.com/pixelpark/ppnet) - a minimal social network that lets you own your data.
 * [MK Note](https://github.com/Mo0812/MKNote) - A markdown powered note app running offline
 * [Koia](https://github.com/centeractive/koia) - A privacy-focused online charting and pivot tool
+* [eMission](https://emissionsystem.org) - Medical mission support database
+  * [eMission repository](https://github.com/alfille/eMission)
+  * [Published paper describing eMission](https://link.springer.com/article/10.1007/s44250-023-00035-9#citeas)
