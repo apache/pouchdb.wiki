@@ -51,3 +51,4 @@ If you have more, feel free to add them.
 * [eMission](https://emissionsystem.org) - Medical mission support database
   * [eMission repository](https://github.com/alfille/eMission)
   * [Published paper describing eMission](https://link.springer.com/article/10.1007/s44250-023-00035-9#citeas)
+* [UnfairSpinWheel](https://github.com/jim60105/UnfairSpinWheel) - An unfair spin wheel game that utilizes pouchdb to save data at the front end.
