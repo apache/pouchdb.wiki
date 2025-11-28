@@ -1,1 +1,1 @@
-Welcome to the pouchdb wiki!
+Deprecated
